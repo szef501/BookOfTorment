@@ -4100,6 +4100,7 @@ OUTER_SET $sr(~color_off~)     = RESOLVE_STR_REF (@44)
 ACTION_IF (~%LANGUAGE%~ STR_EQ ~polish~)  BEGIN OUTER_SPRINT bt_inst ~pl_PL~ END
 ELSE ACTION_IF (~%LANGUAGE%~ STR_EQ ~schinese~) BEGIN OUTER_SPRINT bt_inst ~zh_CN~ END
 ELSE ACTION_IF (~%LANGUAGE%~ STR_EQ ~italian~)  BEGIN OUTER_SPRINT bt_inst ~it_IT~ END
+ELSE ACTION_IF (~%LANGUAGE%~ STR_EQ ~russian~) BEGIN OUTER_SPRINT bt_inst ~ru_RU~ END
 ELSE BEGIN OUTER_SPRINT bt_inst ~en_US~ END
 
 //======================\\

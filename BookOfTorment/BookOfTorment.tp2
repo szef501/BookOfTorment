@@ -25,6 +25,11 @@ LANGUAGE ~Simplified Chinese~
     ~BookOfTorment/lang/schinese/setup.tra~
     ~BookOfTorment/lang/schinese/g-bt.tra~
 
+LANGUAGE ~Russian~
+    ~russian~
+    ~BookOfTorment/lang/russian/setup.tra~
+    ~BookOfTorment/lang/russian/g-bt.tra~
+
 BEGIN @01
 REQUIRE_PREDICATE (GAME_IS ~pstee~) @02
 	
