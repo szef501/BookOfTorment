@@ -66,6 +66,7 @@ menu
 	name 'SKINS'
 	modal
 	align center center
+	size 1200 768
 	popupSound 1
 	onOpen
 	"
@@ -85,30 +86,25 @@ menu
 		
 		for index, var in ipairs(SkinsOptionsSliders) do
 			var[6] = SkinsGetSliderOption(index)
-			var[1] = 0
-			if var[3] == 0 then
-				var[5] = 0
-			else
-				var[5] = 2
- 			end
+			-- Keep the slider's label and multiplier unchanged.
 		end
 		
 		
 	"
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 768
 		mosaic	'g-btlin'
 	}
 	label
 	{
-		area 1108 38 214 229
+		area 974 52 188 201
 		bam "POPUPIMG"
 		sequence 0
 	}
 	label
 	{
-		area		72 176 324 64
+		area		62 176 310 64
 		text		"Book of Torment"
 		text style	title
 		text font "exocet"
@@ -118,7 +114,7 @@ menu
 	
 	text
 	{
-		area		464 148 410 126
+		area		392 148 410 126
 		text		lua "getStringFromAmbiguousSource(helpString)"
 		text style	normal
 		text align center center
@@ -126,12 +122,12 @@ menu
 	}
 	text
 	{
-		area		64 350 346 195
+		area		56 362 304 171
 		mosaic		lua "GetDboxImgString()"
 	}
 	text
 	{
-		area		64 350 346 195
+		area		56 362 304 171
 		mosaic		lua "GetDboxImgString()"
 		action
 		"
@@ -144,12 +140,12 @@ menu
 	}
 	text
 	{
-		area		488 350 346 195
+		area		429 362 304 171
 		mosaic		lua "GetInvImgString()"
 	}
 	text
 	{
-		area		488 350 346 195
+		area		429 362 304 171
 		mosaic		lua "GetInvImgString()"
 		action
 		"
@@ -162,12 +158,12 @@ menu
 	}
 	text
 	{
-		area		916 350 346 195
+		area		805 362 304 171
 		mosaic		lua "GetJournalImgString()"
 	}
 	text
 	{
-		area		916 350 346 195
+		area		805 362 304 171
 		mosaic		lua "GetJournalImgString()"
 		action
 		"
@@ -180,7 +176,7 @@ menu
 	}
 	text
 	{
-		area		42 596 178 36
+		area		44 578 310 30
 		text lua "BT('DIALOGUE_BOX')"
 		text style	"button"
 		text align left center
@@ -196,7 +192,7 @@ menu
 	}
 	slider
 	{
-		area 300 596 110 36
+		area 238 608 110 36
 		position "SkinsOptionsSliders[1][6]"
 		bam	 'SLDRSTAR'
 		mosaic sliderbg
@@ -214,7 +210,7 @@ menu
 	}
 	text
 	{
-		area		198 596 88 36
+		area		44 608 185 36
 		text lua "GetdboxSliderString()"
 		text style	"button"
 		text align left center
@@ -224,13 +220,13 @@ menu
 	--kolory
 	label
 	{
-		area		106 656 256 40
+		area		92 656 280 40
 		mosaic "ablrow"
 		
 	}
 	text
 	{
-		area		147 656 215 40
+		area		129 656 240 40
 	
 		text lua "getbtstatustext()"
 		text style	"button"
@@ -249,7 +245,7 @@ menu
 	button
 	{
     bam 'ivsiad'         
-    area 112 662 27 27
+    area 99 662 27 27
 
     --text "+"
     text style "button"
@@ -267,7 +263,7 @@ menu
 	button
 	{
     bam 'ivsimi'    
-    area 112 662 27 27
+    area 99 662 27 27
 
     --text "+"
     text style "button"
@@ -306,7 +302,7 @@ menu
 	--}
 	text
 	{
-		area		470 596 178 36
+		area		417 578 310 30
 		text lua "BT('INVENTORY')"
 		text style	"button"
 		text align left center
@@ -322,7 +318,7 @@ menu
 	}
 	slider
 	{
-		area 724 596 110 36
+		area 611 608 110 36
 		position "SkinsOptionsSliders[2][6]"
 		bam	 'SLDRSTAR'
 		mosaic sliderbg
@@ -340,7 +336,7 @@ menu
 	}
 	text
 	{
-		area		634 596 68 36
+		area		417 608 185 36
 		text lua "GetInvSliderString()"
 		text style	"button"
 		text align left center
@@ -350,7 +346,7 @@ menu
 	
 	text
 	{
-		area		894 596 178 36
+		area		790 578 310 30
 		text lua "BT('JOURNAL')"
 		text style	"button"
 		text align left center
@@ -367,7 +363,7 @@ menu
 	}
 	slider
 	{
-		area 1146 596 110 36
+		area 984 608 110 36
 		position "SkinsOptionsSliders[3][6]"
 		bam	 'SLDRSTAR'
 		mosaic sliderbg
@@ -385,7 +381,7 @@ menu
 	}
 	text
 	{
-		area		1052 596 68 36
+		area		790 608 185 36
 		text lua "GetJournalSliderString()"
 		text style	"button"
 		text align left center
@@ -396,7 +392,7 @@ menu
 	
 	button
 	{
-		area		500 674 138 56
+		area		439 674 138 56
 		bam			NORMBUTT
 		text 		"CANCEL_BUTTON"
 		text style	"button"
@@ -414,7 +410,7 @@ menu
 	
 	button
 	{
-		area		680 674 138 56
+		area		597 674 138 56
 		bam			NORMBUTT
 		sequence	2
 		text 		"DONE_BUTTON" --Done
@@ -459,7 +455,7 @@ menu
     elseif SkinsOptionsSliders[1][6] == 2 then
     Infinity_PushMenu('DBOX_IMG3') 
 	else
-	Infinity_PushMenu('DBOX_IMG4')
+	Infinity_PushMenu('DBOX_IMG1')
     end
 	"
 	button
@@ -470,14 +466,16 @@ menu
 	menu
 	{
 	name 'DBOX_IMG1'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btcla"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -488,14 +486,16 @@ menu
 	menu
 	{
 	name 'DBOX_IMG2'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btpor"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -506,14 +506,16 @@ menu
 	menu
 	{
 	name 'DBOX_IMG3'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btsd1"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -524,14 +526,16 @@ menu
 	menu
 	{
 	name 'DBOX_IMG4'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btttn"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -561,14 +565,16 @@ menu
 	menu
 	{
 	name 'INV_IMG1'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btdef"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -579,14 +585,16 @@ menu
 	menu
 	{
 	name 'INV_IMG2'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btsh1"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -597,14 +605,16 @@ menu
 		menu
 	{
 	name 'INV_IMG3'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"inv-iw"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -632,14 +642,16 @@ menu
 	menu
 	{
 	name 'JOURNAL_IMG1'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btjol"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -650,14 +662,16 @@ menu
 	menu
 	{
 	name 'JOURNAL_IMG2'
+	align center center
+	size 1200 675
 	label
 	{
-		area 0 0 1366 768
+		area 0 0 1200 675
 		mosaic	"g-btjnw"
 	}
 	button
 	{
-		area		1288 36 50 50
+		area		1128 36 50 50
 		bam			"XBUTT"
 		action
 		"
@@ -791,9 +805,9 @@ menu
 		e:GetObjectGame():SetCampaign('PST')
 		Infinity_PushMenu('START_MAIN')
 		Infinity_SetBackground('BACKGROUND_START')
-		SkinsOptionsSliders[1][6] = Infinity_GetINIValue('Graphics','Dialogue Box Skin',0)
-		SkinsOptionsSliders[2][6] = Infinity_GetINIValue('Graphics','Inventory Skin',0)
-		SkinsOptionsSliders[3][6] = Infinity_GetINIValue('Graphics','Journal Screen',0)
+		SkinsOptionsSliders[1][6] = math.max(0, math.min(2, math.floor(tonumber(Infinity_GetINIValue('Graphics','Dialogue Box Skin',0)) or 0)))
+		SkinsOptionsSliders[2][6] = math.max(0, math.min(1, math.floor(tonumber(Infinity_GetINIValue('Graphics','Inventory Skin',0)) or 0)))
+		SkinsOptionsSliders[3][6] = math.max(0, math.min(1, math.floor(tonumber(Infinity_GetINIValue('Graphics','Journal Screen',0)) or 0)))
 		
 	"~
 	
@@ -822,7 +836,7 @@ menu
 		elseif SkinsOptionsSliders[1][6] == 2 then
 		Infinity_PushMenu('SDB_BACKGROUND_DIALOG')
 		else
-		Infinity_PushMenu('TTON_BACKGROUND_DIALOG')
+		Infinity_PushMenu('ORIGINAL_BACKGROUND_DIALOG')
 		end
 		
 		if(dialogViewMode) then
@@ -3317,7 +3331,7 @@ function GetDboxImgString()
 	if SkinsOptionsSliders[1][6] == 0 then return "g-btcla"
 	elseif SkinsOptionsSliders[1][6] == 1 then return "g-btpor"
 	elseif SkinsOptionsSliders[1][6] == 2 then return "g-btsd1"
-	else return "g-btttn" end
+	else return "g-btcla" end
 end
 function GetInvImgString()
 	if SkinsOptionsSliders[2][6] == 0 then return "g-btdef"
@@ -4061,6 +4075,11 @@ styles =
 		halign = 'center',
 	},~
 	
+// LibrBskr has no Cyrillic glyphs. Keep it for other game languages.
+	PATCH_IF (~%EE_LANGUAGE%~ STR_EQ ~ru_RU~) BEGIN
+		REPLACE_TEXTUALLY EXACT_MATCH ~font = 'LibrBskr'~ ~font = 'bookmani'~
+	END
+
 //===============\\
 // 14. Languages \\
 //===============\\
@@ -4111,7 +4130,7 @@ COPY_EXISTING ~UI.menu~ ~override~
 REPLACE_TEXTUALLY ~listMetaInfo = {}~ 
 ~listMetaInfo = {}
 bt_use_custom_color = bt_use_custom_color or 0
-bt_use_custom_color = Infinity_GetINIValue('Graphics', 'BT Use Custom Color', 0)~
+bt_use_custom_color = (tonumber(Infinity_GetINIValue('Graphics', 'BT Use Custom Color', 0)) == 1) and 1 or 0~
 
 REPLACE_TEXTUALLY ~`[%TAB%%LNL%%MNL%%WNL%]+menu+[%TAB%%LNL%%MNL%%WNL%]+{[ %TAB%%LNL%%MNL%%WNL%]+name "WELCOME_MENU"~ 
 	
